@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            background-color: #fff0f3;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            color: #e30af7;
+            padding: 50px;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 500px;
+            margin: auto;
+        }
+        /* Style for your photo gallery */
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        .gallery img {
+            width: 45%; /* Shows two images side-by-side */
+            border-radius: 10px;
+            object-fit: cover;
+            height: 150px;
+            border: 2px solid #ffb3c1;
+        }
+        .main-img {
+            width: 100%;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+        h1 { font-size: 24px; }
+        p { color: #590d22; line-height: 1.6; }
+        .heart { font-size: 50px; cursor: pointer; transition: transform 0.2s; }
+        .heart:hover { transform: scale(1.2); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="heart">❤️</div>
+    <h1>For My Finnie, My Headache, My Only Special Someone</h1>
+
+    <div class="gallery">
+        <img src="by the water.jpg" alt="By the water">
+        <img src="video call smile.jpg" alt="Video call smile">
+        <img src="lunch date.jpg" alt="Lunch date">
+        <img src="close up.jpg" alt="Close up">
+        <img src="outside walk.jpg" alt="Outside walk">
+        <img src="happy moment.jpg" alt="Happy moment">
+    </div>
+
+    <p>"You are the CSS/Javascript to my HTML—you give my life style and structure Ms. Finnie Sungitin."</p>
+    
+    <h3>Our Song, your song is also my song🎵</h3>
+    <audio controls>
+      <source src="Regine Velasquez - Araw Gabi (Khel Pangilinan) _ BRS Episode 2 Full Performance.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+</div>
+
+<script>
+    document.querySelector('.heart').onclick = function() {
+        alert("I love you more than coffee! (And that's a lot.)");
+    };
+</script>
+
+</body>
+</html>
+HAPPY 6TH MONTHSARY KULITEENS FINNIE
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            background-color: #fff0f3;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            color: #ff4d6d;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 500px;
+            margin: auto;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        .gallery img {
+            width: 45%; 
+            border-radius: 10px;
+            object-fit: cover;
+            height: 150px;
+            border: 2px solid #ffb3c1;
+            transition: transform 0.3s;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+        h1 { font-size: 24px; margin-bottom: 10px; }
+        p { color: #590d22; line-height: 1.6; }
+        
+        /* Interactive Elements */
+        .heart { font-size: 50px; cursor: pointer; transition: transform 0.2s; }
+        .heart:active { transform: scale(0.8); }
+        
+        .surprise-btn {
+            background-color: #ff4d6d;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+        
+        #hidden-message {
+            display: none; /* Stays hidden until clicked */
+            margin-top: 20px;
+            padding: 15px;
+            background: #fff0f3;
+            border-radius: 10px;
+            font-style: italic;
+            animation: fadeIn 1s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        audio {
+            margin-top: 20px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="heart" title="Click me!">❤️</div>
+    <h1>For My Special Someone</h1>
+
+    <div class="gallery">
+        <img src="1.jpg">
+        <img src="2.jpg">
+        <img src="3.jpg">
+        <img src="4.jpg">
+        <img src="6.jpg">
+        <img src="7.jpg">
+    </div>
+
+    <p style="margin-top: 20px;">"You are the CSS/ Javascript forever to my HTML—you give my life style and structure."</p>
+    
+    <button class="surprise-btn" onclick="revealMessage()">Click for a Surprise</button>
+    <div id="hidden-message">
+        "I just wanted to say that every moment with you is my favorite. 
+        Thank you for being you! FOR BEING MAKULIT IN MAH WORLD "
+    </div>
+
+    <h3 style="margin-top:25px;">Press Play 🎵</h3>
+    <audio controls>
+      <source src="December Avenue - Saksi Ang Langit (Lyrics).mp3" type="audio/mpeg">
+      Your browser doesn't support audio.
+    </audio>
+</div>
+
+<script>
+    // The surprise function
+    function revealMessage() {
+        var x = document.getElementById("hidden-message");
+        if (x.style.display === "none" || x.style.display === "") {
+            x.style.display = "block";
+        } else {
+            x.style.display = "none";
+        }
+    }
+
+    // Heart click alert
+    document.querySelector('.heart').onclick = function() {
+        alert("Ayy Bat Pinindot lalo ako nainlove sayou ayieee pakak mwahh iloveyouu wag sa kabit jk Sending a million virtual hugs! 🤗");
+    };
+</script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            background-color: #fff0f3;
+            font-family: 'Segoe UI', sans-serif;
+            text-align: center;
+            color: #ff4d6d;
+            overflow-x: hidden; /* Prevents side-scrolling from falling hearts */
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 500px;
+            margin: 50px auto;
+            position: relative;
+            z-index: 10; /* Keeps the content above the falling hearts */
+        }
+        
+        /* The "Fiorold" Falling Hearts Styling */
+        .Fiorold {
+            position: fixed;
+            top: -10%;
+            color: #ff4d6d;
+            font-size: 20px;
+            user-select: none;
+            z-index: 1;
+            animation: fall linear forwards;
+        }
+
+        @keyframes fall {
+            to { transform: translateY(110vh); }
+        }
+
+        .surprise-btn {
+            background-color: #ff4d6d;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            margin: 10px;
+            text-decoration: none;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Our Special Place</h1>
+    <p>Every "Fiorold" heart falling represents a memory.</p>
+    
+    <a href="Untitled-3.html" target="_blank" class="surprise-btn">Our Shared Memories</a>
+    
+    <br>
+    <button class="surprise-btn" onclick="createHeart()">ILOVEYOUUU SO MATCH!</button>
+</div>
+
+<script>
+    function createHeart() {
+        const heart = document.createElement('div');
+        heart.classList.add('Fiorold');
+        heart.innerHTML = '❤️'; // You can change this to "Fiorold" if you want the word to fall!
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.animationDuration = Math.random() * 3 + 2 + 's';
+        heart.style.opacity = Math.random();
+        
+        document.body.appendChild(heart);
+
+        // Remove the heart after it falls to keep the page fast
+        setTimeout(() => { heart.remove(); }, 5000);
+    }
+
+    // Automatically create hearts every 500ms
+    setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6 Love monthsary With You with more kupal pa at the same time</title>
+    <style>
+        body {
+            background-color: #fce4ec; /* Light pink background */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            color: #880e4f;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+            animation: fadeIn 3s;
+        }
+
+        .video-container {
+            width: 90%;
+            max-width: 600px;
+            background: white;
+            padding: 10px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            width: 90%;
+            max-width: 1000px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Happy 6th monthsary! ❤️</h1>
+
+    <div class="video-container">
+        <video id="myVideo" autoplay muted loop controls>
+            <source src="received_1491150845340267.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <h1>Happy 6th monthsary with you more kupal to come! ❤️</h1>
+
+    <div class="video-container">
+        <video id="myVideo" autoplay muted loop controls>
+            <source src="video_20251005_195641.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    
+ <h1>Happy 6th monthsary! ❤️</h1>
+
+    <div class="video-container">
+        <video id="myVideo" autoplay muted loop controls>
+            <source src="InShot_20250914_190851826.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+
+    <div class="gallery">
+        <img src="1.jpg" alt="Memory 1">
+        <img src="2.jpg" alt="Memory 2">
+        <img src="3.jpg" alt="Memory 3">
+    </div>
+
+    <script>
+        // Most browsers block video sound on "autoplay". 
+        // This script tries to unmute if the user clicks anywhere on the page.
+        document.body.addEventListener('click', function() {
+            var video = document.getElementById('myVideo');
+            video.muted = false;
+        }, {once: true});
+    </script>
+
+</body>
+</html>
+
+
+<script>
+    function createHeart() {
+        const heart = document.createElement('div');
+        heart.classList.add('Fiorold');
+        
+        // This adds the name you wanted to the falling animation
+        heart.innerHTML = 'Fiorold ❤️'; 
+        
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.animationDuration = Math.random() * 3 + 3 + 's';
+        heart.style.fontSize = Math.random() * 10 + 15 + 'px';
+        heart.style.opacity = Math.random();
+        
+        document.body.appendChild(heart);
+
+        setTimeout(() => { heart.remove(); }, 6000);
+    }
+
+    setInterval(createHeart, 400); // Hearts fall every 0.4 seconds
+</script>
